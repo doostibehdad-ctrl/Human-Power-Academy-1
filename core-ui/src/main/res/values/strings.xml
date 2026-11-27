@@ -1,0 +1,399 @@
+<resources>
+    <string name="brand_wordmark">HUMAN POWER ACADEMY</string>
+    <string name="brand_title_localized">آکادمی توانمندی انسان</string>
+    <string name="phase_one_badge">PHASE 01 · FOUNDATION</string>
+
+    <string name="nav_home">خانه</string>
+    <string name="nav_ascent">صعود</string>
+    <string name="nav_library">کتابخانه</string>
+    <string name="nav_practice">تمرین</string>
+    <string name="nav_progress">پیشرفت</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <string name="cd_navigate_back">بازگشت</string>
+    <string name="cd_open_settings">باز کردن تنظیمات</string>
+    <string name="cd_brand_emblem">نشان معماری آکادمی توانمندی انسان</string>
+
+    <string name="splash_subtitle">بنیاد آموزشی مهارت‌های انسانی</string>
+    <string name="splash_initializing">در حال آماده‌سازی ساختار پایه…</string>
+
+    <string name="home_welcome_title">خوش آمدید به آکادمی توانمندی انسان</string>
+    <string name="home_welcome_body">ساختار پایه برنامه آماده است. در این مرحله، محیط کاربری، ناوبری اصلی و پایگاه داده محلی بدون داده‌های آزمایشی یا ساختگی راه‌اندازی شده‌اند.</string>
+    <string name="home_section_stage">مرحله یادگیری فعلی</string>
+    <string name="home_stage_empty_title">هنوز مرحله‌ای فعال نشده است</string>
+    <string name="home_stage_empty_desc">مسیر هفت‌مرحله‌ای صعود در ساختار پروژه تعریف شده است؛ پس از ورود بسته‌های آموزشی، مرحله فعال شما در اینجا نمایش داده می‌شود.</string>
+    <string name="home_stage_cta">مشاهده مسیر هفت‌مرحله‌ای</string>
+
+    <string name="home_section_continue">ادامه یادگیری</string>
+    <string name="home_continue_empty_title">مسیر مطالعه آماده دریافت محتوا</string>
+    <string name="home_continue_empty_desc">هنوز درس یا فصلی در کتابخانه محلی بارگذاری نشده است تا مطالعه آن ادامه یابد.</string>
+    <string name="home_continue_cta">ورود به کتابخانه</string>
+
+    <string name="home_section_mission">مأموریت روزانه</string>
+    <string name="home_mission_empty_title">مأموریت روزانه‌ای ثبت نشده است</string>
+    <string name="home_mission_empty_desc">موتور مأموریت‌های روزانه و چالش‌های کاربردی در فازهای بعدی به این بخش متصل خواهد شد.</string>
+
+    <string name="home_section_activity">فعالیت‌های اخیر</string>
+    <string name="home_activity_empty_title">سابقه‌ای وجود ندارد</string>
+    <string name="home_activity_empty_desc">هیچ فعالیت یادگیری ثبت نشده است؛ پس از آغاز مطالعه، تاریخچه واقعی شما اینجا ثبت می‌شود.</string>
+
+    <string name="home_section_progress">نمای کلی پیشرفت</string>
+    <string name="home_progress_empty_title">تحلیل پیشرفت در انتظار داده‌های واقعی</string>
+    <string name="home_progress_empty_desc">آمار و شاخص‌های پیشرفت تنها بر اساس مطالعه واقعی محاسبه می‌شوند و در فاز اول عدد ساختگی نمایش داده نمی‌شود.</string>
+
+    <string name="ascent_header_title">مسیر هفت‌مرحله‌ای صعود</string>
+    <string name="ascent_header_subtitle">ساختار مرجع هفت مرحله رشد در آکادمی توانمندی انسان. محتوای آموزشی هر مرحله در فازهای بعدی افزوده می‌شود.</string>
+    <string name="ascent_stage_status_placeholder">ساختار پایه فاز ۱</string>
+    <string name="ascent_stage_detail_title">جایگاه ساختاری مرحله</string>
+    <string name="ascent_stage_detail_body">این مرحله به‌عنوان شناسه رسمی مسیر صعود ثبت شده است. محتوای آموزشی، داستان‌ها و تمرین‌های این مرحله در فازهای بعدی وارد می‌شوند.</string>
+    <string name="ascent_stage_dialog_close">بستن</string>
+
+    <string name="library_header_title">کتابخانه آموزشی</string>
+    <string name="library_empty_title">بسته‌های آموزشی هنوز وارد نشده‌اند</string>
+    <string name="library_empty_desc">در فاز اول، ساختار نگهداری و کتابخانه آماده است. بسته‌های آموزشی رسمی در فازهای بعدی وارد و در این بخش فهرست خواهند شد.</string>
+    <string name="library_packages_count_label">بسته‌های واردشده در دستگاه</string>
+
+    <string name="practice_header_title">فضای تمرین و مأموریت</string>
+    <string name="practice_daily_title">مأموریت‌های روزانه</string>
+    <string name="practice_daily_desc">این بخش برای تمرین‌های کوتاه روزانه در نظر گرفته شده است و با راه‌اندازی موتور مأموریت در فازهای بعدی فعال می‌شود.</string>
+    <string name="practice_challenges_title">چالش‌های فصلی</string>
+    <string name="practice_challenges_desc">چالش‌های ارزیابی و تثبیت مهارت هر فصل پس از ورود بسته‌های محتوایی در این قسمت در دسترس خواهند بود.</string>
+
+    <string name="progress_header_title">پایه تحلیل پیشرفت</string>
+    <string name="progress_empty_title">شاخصی برای نمایش وجود ندارد</string>
+    <string name="progress_empty_desc">در فاز اول هیچ آمار ساختگی تولید نمی‌شود. زیرساخت ذخیره‌سازی محلی برای ثبت پیشرفت واقعی در فازهای آینده آماده است.</string>
+    <string name="progress_foundation_title">وضعیت زیرساخت سنجش محلی</string>
+    <string name="progress_db_ready">آماده</string>
+    <string name="progress_db_pending">در حال راه‌اندازی</string>
+    <string name="progress_schema_label">نسخه اسکیما</string>
+    <string name="progress_packages_label">بسته‌های فعال</string>
+
+    <string name="settings_language_section">زبان برنامه</string>
+    <string name="settings_language_persian">فارسی (پیش‌فرض · راست‌به‌چپ)</string>
+    <string name="settings_language_english">English (چپ‌به‌راست)</string>
+    <string name="settings_theme_section">پوسته ظاهری</string>
+    <string name="settings_theme_obsidian">تاریک عمیق (پیش‌فرض)</string>
+    <string name="settings_theme_graphite">گرافیت شبانه</string>
+    <string name="settings_theme_light">روشن تحریریه</string>
+
+    <string name="settings_about_section">درباره برنامه</string>
+    <string name="settings_about_product_label">نام محصول</string>
+    <string name="settings_about_phase_label">فاز معماری</string>
+    <string name="settings_about_version_label">نسخه</string>
+    <string name="settings_about_appid_label">شناسه برنامه</string>
+
+    <string name="settings_local_data_section">اطلاعات داده‌های محلی</string>
+    <string name="settings_local_db_status_label">وضعیت پایگاه داده Room</string>
+    <string name="settings_local_schema_label">نسخه پایگاه داده</string>
+    <string name="settings_local_packages_label">بسته‌های محتوای محلی</string>
+    <string name="settings_local_persistence_label">موتورهای ذخیره‌سازی</string>
+    <string name="settings_local_persistence_value">Room SQLite + DataStore</string>
+
+    <!-- Phase 02: Reference Management -->
+    <string name="ref_section_title">مخزن اسناد مرجع</string>
+    <string name="ref_section_subtitle">مدیریت اسناد معماری، قرارداد اسکیمای محتوا و قوانین اعتبارسنجی آفلاین</string>
+    <string name="ref_stat_total">کل اسناد</string>
+    <string name="ref_stat_active">فعال</string>
+    <string name="ref_stat_inactive">غیرفعال</string>
+    <string name="ref_stat_attention">نیازمند بررسی</string>
+    <string name="ref_import_button">وارد کردن فایل JSON مرجع</string>
+    <string name="ref_empty_list">هنوز هیچ سند مرجعی در رجیستری ثبت نشده است.</string>
+    <string name="ref_conflict_banner_title">تعارض میان مراجع فعال</string>
+
+    <string name="ref_cat_architecture">مرجع معماری آموزشی</string>
+    <string name="ref_cat_schema">مرجع اسکیمای محتوا</string>
+    <string name="ref_cat_other">سند مرجع تکمیلی</string>
+    <string name="ref_cat_package">بسته محتوایی (پیش‌نمایش فاز ۲)</string>
+    <string name="ref_cat_unsupported">سند پشتیبانی‌نشده</string>
+
+    <string name="ref_status_valid">معتبر</string>
+    <string name="ref_status_warnings">معتبر با هشدار</string>
+    <string name="ref_status_invalid">نامعتبر</string>
+    <string name="ref_state_active">فعال</string>
+    <string name="ref_state_inactive">غیرفعال</string>
+    <string name="ref_dep_issue_badge">وابستگی نیازمند بررسی</string>
+    <string name="ref_updated_label">به‌روزرسانی</string>
+
+    <string name="ref_detail_title">جزئیات سند مرجع</string>
+    <string name="ref_tab_overview">نمای کلی</string>
+    <string name="ref_tab_validation">اعتبارسنجی</string>
+    <string name="ref_tab_dependencies">وابستگی‌ها</string>
+    <string name="ref_tab_json">JSON اصلی</string>
+    <string name="ref_tab_versions">نسخه‌ها</string>
+
+    <string name="ref_action_activate">فعال‌سازی</string>
+    <string name="ref_action_deactivate">غیرفعال‌سازی</string>
+    <string name="ref_action_remove">حذف سند</string>
+    <string name="ref_action_restore">بازیابی این نسخه</string>
+    <string name="ref_action_compare">مقایسه با نسخه فعلی</string>
+
+    <string name="ref_remove_confirm_title">تأیید حذف سند مرجع</string>
+    <string name="ref_remove_confirm_body">آیا مطمئن هستید که می‌خواهید این سند مرجع و تاریخچه نسخه‌های محلی آن را حذف کنید؟ این عملیات قابل بازگشت نیست.</string>
+    <string name="ref_confirm">تأیید</string>
+    <string name="ref_cancel">انصراف</string>
+    <string name="ref_close">بستن</string>
+
+    <string name="ref_meta_doc_id">شناسه سند</string>
+    <string name="ref_meta_doc_type">نوع سند</string>
+    <string name="ref_meta_version">نسخه</string>
+    <string name="ref_meta_languages">زبان‌ها</string>
+    <string name="ref_meta_checksum">امضای SHA-256</string>
+    <string name="ref_meta_format_name">نام قالب</string>
+    <string name="ref_meta_schema_version">نسخه اسکیما</string>
+    <string name="ref_meta_template_type">نوع الگو</string>
+    <string name="ref_meta_storage_path">مسیر محلی</string>
+
+    <string name="ref_no_findings">هیچ خطا یا هشدار اعتبارسنجی ثبت نشده است.</string>
+    <string name="ref_no_dependencies">این سند هیچ وابستگی اعلام‌شده‌ای ندارد.</string>
+    <string name="ref_dep_satisfied">تأمین‌شده</string>
+    <string name="ref_dep_issue">ناموجود یا ناسازگار</string>
+    <string name="ref_current_version_badge">نسخه فعلی</string>
+    <string name="ref_json_loading">در حال بارگذاری JSON اصلی…</string>
+    <string name="ref_json_unavailable">محتوای JSON اصلی در دسترس نیست.</string>
+
+    <string name="ref_preview_title">پیش‌نمایش و اعتبارسنجی فایل</string>
+    <string name="ref_preview_confirm_import">ثبت در مخزن مرجع</string>
+    <string name="ref_preview_confirm_update">تأیید به‌روزرسانی نسخه</string>
+    <string name="ref_preview_duplicate_notice">سند تکراری: این شناسه با همین نسخه قبلاً در رجیستری ثبت شده است و جایگزین نمی‌شود.</string>
+    <string name="ref_preview_update_notice">سندی با این شناسه در رجیستری وجود دارد. با تأیید، نسخه جدید ثبت می‌شود و نسخه قبلی در تاریخچه قابل بازیابی باقی می‌ماند.</string>
+    <string name="ref_preview_package_notice">این فایل یک بسته محتوایی (Content Package) است. در فاز دوم ساختار آن بررسی می‌شود، اما به‌عنوان مرجع عادی یا محتوای درسی وارد نمی‌شود.</string>
+
+    <string name="ref_compare_title">مقایسه نسخه‌ها</string>
+    <string name="ref_compare_same_checksum">محتوای هر دو نسخه یکسان است (Checksum برابر).</string>
+    <string name="ref_compare_added_keys">کلیدهای افزوده‌شده</string>
+    <string name="ref_compare_removed_keys">کلیدهای حذف‌شده</string>
+    <string name="ref_compare_modified_keys">کلیدهای تغییریافته</string>
+    <string name="ref_compare_none">موردی یافت نشد</string>
+
+    <string name="ref_err_read_file">خطا در خواندن فایل انتخاب‌شده از حافظه دستگاه.</string>
+    <string name="ref_msg_imported">سند مرجع با موفقیت ثبت شد.</string>
+    <string name="ref_msg_updated">نسخه جدید سند ثبت شد و نسخه قبلی حفظ گردید.</string>
+    <string name="ref_msg_restored">نسخه انتخاب‌شده با موفقیت بازیابی شد.</string>
+    <string name="ref_msg_removed">سند مرجع با تأیید شما حذف شد.</string>
+
+    <!-- Phase 03: Content Package Management -->
+    <string name="pkg_section_title">مدیریت بسته‌های محتوایی</string>
+    <string name="pkg_section_subtitle">ورود آفلاین، اعتبارسنجی اسکیما، ساختار هفت‌مرحله‌ای صعود و مدیریت نسخه‌های محتوا</string>
+    <string name="pkg_import_button">وارد کردن بسته محتوایی (JSON)</string>
+    <string name="pkg_history_button">تاریخچه ورود</string>
+    <string name="pkg_revalidate_all_button">اعتبارسنجی مجدد همه</string>
+    <string name="pkg_empty_list">هنوز هیچ بسته محتوایی وارد نشده است. فایل JSON بسته را وارد کنید تا ساختار آموزشی ساخته شود.</string>
+
+    <string name="pkg_stat_packages">بسته‌ها</string>
+    <string name="pkg_stat_chapters">فصل‌ها</string>
+    <string name="pkg_stat_lessons">درس‌ها</string>
+    <string name="pkg_stat_assessments">تمرین و آزمون</string>
+
+    <string name="pkg_hierarchy_title">ساختار سلسله‌مراتبی محتوا (مدل صعود)</string>
+    <string name="pkg_hierarchy_empty_stage">در انتظار انتشار بسته محتوایی برای این مرحله</string>
+    <string name="pkg_hierarchy_chapters_count">%1$d فصل · %2$d درس</string>
+
+    <string name="pkg_search_hint">جستجو بر اساس عنوان یا شناسه محتوا…</string>
+    <string name="pkg_filter_stage_all">همه مراحل</string>
+    <string name="pkg_filter_type_all">همه انواع بسته</string>
+    <string name="pkg_filter_lang_all">همه زبان‌ها</string>
+    <string name="pkg_filter_status_all">همه وضعیت‌ها</string>
+    <string name="pkg_filter_status_active">فقط فعال</string>
+    <string name="pkg_filter_status_inactive">فقط غیرفعال</string>
+    <string name="pkg_sort_newest">جدیدترین ورود</string>
+    <string name="pkg_sort_oldest">قدیمی‌ترین ورود</string>
+    <string name="pkg_sort_version">بالاترین نسخه</string>
+    <string name="pkg_filter_version_hint">فیلتر نسخه (مثلاً 1.0.0)</string>
+    <string name="pkg_filter_date_all">همه تاریخ‌ها</string>
+    <string name="pkg_filter_date_7d">۷ روز اخیر</string>
+    <string name="pkg_filter_date_30d">۳۰ روز اخیر</string>
+
+    <string name="pkg_type_part">بسته مرحله/بخش</string>
+    <string name="pkg_type_chapter">بسته فصل</string>
+    <string name="pkg_type_lesson">بسته درس</string>
+    <string name="pkg_type_assessment">بسته ارزیابی</string>
+    <string name="pkg_type_mixed">بسته ترکیبی</string>
+
+    <string name="pkg_count_parts">بخش</string>
+    <string name="pkg_count_chapters">فصل</string>
+    <string name="pkg_count_lessons">درس</string>
+    <string name="pkg_count_scenarios">سناریو</string>
+    <string name="pkg_count_practices">تمرین</string>
+    <string name="pkg_count_exams">آزمون</string>
+    <string name="pkg_count_sources">منبع</string>
+
+    <string name="pkg_preview_title">پیش‌نمایش و اعتبارسنجی بسته محتوایی</string>
+    <string name="pkg_preview_new_badge">بسته جدید</string>
+    <string name="pkg_preview_update_badge">به‌روزرسانی بسته</string>
+    <string name="pkg_preview_duplicate_notice">بسته تکراری: این package_id و package_version قبلاً وارد شده‌اند و بازنویسی نمی‌شوند.</string>
+    <string name="pkg_preview_warning_ack">هشدارهای اعتبارسنجی را بررسی کردم و ورود را تأیید می‌کنم</string>
+    <string name="pkg_preview_confirm_import">تأیید و ورود اتمیک</string>
+    <string name="pkg_preview_confirm_update">تأیید به‌روزرسانی بسته</string>
+    <string name="pkg_preview_blocked_errors">ورود بسته به دلیل خطاهای اعتبارسنجی مسدود است.</string>
+    <string name="pkg_preview_diff_title">گزارش تغییرات نسخه (Update Diff)</string>
+    <string name="pkg_preview_diff_added">افزوده: %1$d</string>
+    <string name="pkg_preview_diff_modified">ویرایش: %1$d</string>
+    <string name="pkg_preview_diff_removed">حذف: %1$d</string>
+    <string name="pkg_preview_diff_preserved">پیشرفت حفظ‌شده کاربر: %1$d</string>
+    <string name="pkg_preview_diff_orphaned">سوابق یتیم‌شده بدون حذف: %1$d</string>
+
+    <string name="pkg_detail_title">جزئیات بسته محتوایی</string>
+    <string name="pkg_tab_overview">نمای کلی</string>
+    <string name="pkg_tab_items">آیتم‌ها</string>
+    <string name="pkg_tab_validation">اعتبارسنجی</string>
+    <string name="pkg_tab_dependencies">وابستگی‌ها</string>
+    <string name="pkg_tab_json">JSON اصلی</string>
+    <string name="pkg_tab_versions">نسخه‌ها</string>
+
+    <string name="pkg_action_export">خروجی JSON اصلی</string>
+    <string name="pkg_action_revalidate">اعتبارسنجی مجدد</string>
+    <string name="pkg_action_remove">حذف بسته</string>
+    <string name="pkg_dependent_warning_title">بسته‌های وابسته فعال</string>
+    <string name="pkg_dependent_warning_body">این بسته‌های فعال به بسته فعلی وابسته هستند: %1$s. آیا مطمئن هستید که می‌خواهید ادامه دهید؟ سوابق پیشرفت کاربر هرگز حذف نمی‌شوند.</string>
+    <string name="pkg_remove_confirm_title">تأیید حذف بسته محتوایی</string>
+    <string name="pkg_remove_confirm_body">آیا مطمئن هستید که می‌خواهید بسته محتوایی و نسخه‌های محلی آن را حذف کنید؟ یادداشت‌ها و پیشرفت یادگیری شما حفظ خواهند شد.</string>
+
+    <string name="pkg_history_title">تاریخچه ورود و گزارش عملیات</string>
+    <string name="pkg_history_empty">هنوز هیچ عملیات ورود، به‌روزرسانی یا حذفی ثبت نشده است.</string>
+    <string name="pkg_history_report_title">گزارش کامل عملیات</string>
+    <string name="pkg_export_success">فایل JSON اصلی بسته با موفقیت ذخیره شد.</string>
+    <string name="pkg_export_error">خطا در ذخیره فایل JSON خروجی.</string>
+    <string name="pkg_orphaned_notice">سوابق یادگیری حفظ‌شده بدون بسته فعال (Orphaned): %1$d</string>
+
+    <!-- Phase 04: Educational Experience -->
+    <string name="nav_stage_detail">جزئیات مرحله</string>
+    <string name="nav_chapter_browser">فصل‌ها و درس‌ها</string>
+    <string name="nav_lesson_reader">مطالعه درس</string>
+    <string name="nav_story_viewer">داستان پیوسته بهداد</string>
+    <string name="nav_bookmarks">نشانک‌ها</string>
+    <string name="nav_personal_notes">یادداشت‌های شخصی</string>
+    <string name="nav_reading_preferences">تنظیمات مطالعه</string>
+
+    <string name="stage_status_not_available">بدون محتوای فعال</string>
+    <string name="stage_status_available">آماده شروع</string>
+    <string name="stage_status_in_progress">در حال یادگیری</string>
+    <string name="stage_status_completed">تکمیل‌شده</string>
+    <string name="stage_status_locked">نیازمند پیش‌نیاز</string>
+
+    <string name="lesson_status_not_started">شروع‌نشده</string>
+    <string name="lesson_status_in_progress">در حال مطالعه</string>
+    <string name="lesson_status_completed">تکمیل‌شده</string>
+
+    <string name="home_continue_cta_lesson">ادامه مطالعه درس</string>
+    <string name="home_start_first_lesson">شروع اولین درس</string>
+    <string name="home_chapters_available_section">فصل‌های در دسترس</string>
+    <string name="home_recent_lessons_section">درس‌های اخیر</string>
+    <string name="home_tools_section">ابزارهای مطالعه شخصی</string>
+    <string name="home_overall_progress_summary">%1$d از %2$d درس تکمیل شده</string>
+    <string name="home_stage_progress_counts">%1$d فصل · %2$d درس (%3$d تکمیل‌شده)</string>
+    <string name="home_open_stage_cta">مشاهده فصل‌های مرحله</string>
+    <string name="home_story_timeline_cta">مسیر داستانی بهداد</string>
+
+    <string name="ascent_stage_chapters_summary">%1$d فصل · %2$d از %3$d درس</string>
+    <string name="ascent_stage_locked_reason">پیش‌نیازهای این مرحله هنوز تکمیل نشده‌اند: %1$s</string>
+    <string name="ascent_stage_view_details">مشاهده مرحله و فصل‌ها</string>
+
+    <string name="stage_detail_empty_chapters_title">هنوز فصلی برای این مرحله منتشر نشده است</string>
+    <string name="stage_detail_empty_chapters_desc">هیچ بسته فعالی فصل آموزشی برای این ارتفاع ثبت نکرده است. پس از ورود بسته متناظر از کتابخانه، فصل‌ها اینجا نمایش داده می‌شوند.</string>
+    <string name="stage_detail_open_library_cta">ورود به کتابخانه محتوا</string>
+    <string name="stage_detail_chapters_section">فصل‌های این مرحله</string>
+    <string name="stage_detail_direct_lessons_section">درس‌های مستقل مرحله</string>
+    <string name="stage_detail_browse_all_chapters">مرورگر فصل‌ها</string>
+
+    <string name="chapter_browser_title">مرورگر فصل‌ها</string>
+    <string name="chapter_browser_empty_title">فصلی در دسترس نیست</string>
+    <string name="chapter_browser_empty_desc">هنوز فصلی در بسته‌های فعال بارگذاری نشده است. از کتابخانه یک بسته آموزشی وارد کنید.</string>
+    <string name="chapter_lessons_count">%1$d از %2$d درس تکمیل‌شده</string>
+    <string name="chapter_takeaways_title">نکات کلیدی فصل</string>
+    <string name="chapter_objectives_title">اهداف یادگیری فصل</string>
+    <string name="chapter_prev_button">فصل قبلی</string>
+    <string name="chapter_next_button">فصل بعدی</string>
+
+    <string name="lesson_estimated_minutes">%1$d دقیقه مطالعه</string>
+    <string name="lesson_objectives_title">اهداف یادگیری</string>
+    <string name="lesson_opening_hook_title">آغاز و قلاب ذهنی</string>
+    <string name="lesson_introduction_title">مقدمه</string>
+    <string name="lesson_story_title">داستان درس</string>
+    <string name="lesson_open_story_viewer">باز کردن در نمایشگر داستان</string>
+    <string name="lesson_central_question_title">پرسش مرکزی</string>
+    <string name="lesson_story_analysis_title">تحلیل روان‌شناختی و مشاهده داستان</string>
+    <string name="lesson_analysis_reference">مرجع داستان: %1$s</string>
+    <string name="lesson_analysis_observations">مشاهدات عینی</string>
+    <string name="lesson_analysis_interpretations">تفسیرهای محتاطانه</string>
+    <string name="lesson_analysis_alternatives">توضیح‌های جایگزین</string>
+    <string name="lesson_analysis_concepts">مفاهیم مرتبط</string>
+    <string name="lesson_teaching_sections_title">مباحث آموزشی</string>
+    <string name="lesson_second_examples_title">مثال‌های تکمیلی</string>
+    <string name="lesson_practical_techniques_title">تکنیک‌های کاربردی</string>
+    <string name="lesson_technique_purpose">هدف</string>
+    <string name="lesson_technique_steps">گام‌های اجرا</string>
+    <string name="lesson_technique_contexts">بسترهای مناسب</string>
+    <string name="lesson_technique_avoid">موارد منع استفاده</string>
+    <string name="lesson_technique_ethics">مرز اخلاقی</string>
+    <string name="lesson_limitations_title">محدودیت‌ها و خطاهای رایج</string>
+    <string name="lesson_takeaways_title">جمع‌بندی و نکات کلیدی</string>
+    <string name="lesson_reflection_title">پرسش‌های تأملی</string>
+    <string name="lesson_sources_title">منابع و مطالعه بیشتر</string>
+    <string name="lesson_unsupported_block_title">بخش با قالب ناشناخته (%1$s)</string>
+    <string name="lesson_unsupported_block_desc">ساختار این بخش در این نسخه پشتیبانی نمی‌شود، اما سایر بخش‌های درس به‌طور کامل حفظ و نمایش داده می‌شوند.</string>
+    <string name="lesson_integrity_warning_title">هشدار یکپارچگی محتوا</string>
+    <string name="lesson_missing_title">درس یافت نشد</string>
+    <string name="lesson_missing_desc">شناسه این درس در بسته‌های فعال وجود ندارد یا بسته مربوطه غیرفعال شده است.</string>
+    <string name="lesson_mark_completed">علامت‌گذاری به‌عنوان تکمیل‌شده</string>
+    <string name="lesson_marked_completed">تکمیل‌شده ✓</string>
+    <string name="lesson_prev_button">درس قبلی</string>
+    <string name="lesson_next_button">درس بعدی</string>
+    <string name="lesson_bookmark_add">افزودن به نشانک‌ها</string>
+    <string name="lesson_bookmark_remove">حذف از نشانک‌ها</string>
+    <string name="lesson_notes_title">یادداشت‌های شخصی این درس</string>
+    <string name="lesson_add_note_placeholder">یادداشت شخصی خود درباره این درس را بنویسید…</string>
+    <string name="lesson_save_note">ذخیره یادداشت</string>
+    <string name="lesson_open_reading_prefs">تنظیمات متن</string>
+
+    <string name="story_main_character_badge">شخصیت محوری · CHAR_BEHDAD</string>
+    <string name="story_setting_label">فضا و مکان</string>
+    <string name="story_characters_label">شخصیت‌ها</string>
+    <string name="story_continuity_recurring">خط داستانی پیوسته</string>
+    <string name="story_continuity_standalone">داستان مستقل</string>
+    <string name="story_scenario_context_title">بستر موقعیتی مرتبط</string>
+    <string name="story_prev_button">داستان قبلی</string>
+    <string name="story_next_button">داستان بعدی</string>
+    <string name="story_back_to_lesson">بازگشت به درس مرتبط</string>
+    <string name="story_broken_title">خطا در یکپارچگی داستان</string>
+    <string name="story_empty_title">هنوز داستانی در کتابخانه فعال نیست</string>
+    <string name="story_empty_desc">با ورود بسته‌های آموزشی دارای داستان، مسیر روایی بهداد در این بخش نمایش داده می‌شود.</string>
+    <string name="story_timeline_title">ترتیب زمانی داستان‌ها</string>
+
+    <string name="bookmarks_empty_title">هیچ درسی نشانک‌گذاری نشده است</string>
+    <string name="bookmarks_empty_desc">هنگام مطالعه هر درس می‌توانید با زدن دکمه نشانک، آن را برای دسترسی سریع ذخیره کنید.</string>
+    <string name="bookmarks_open_lesson">باز کردن درس</string>
+    <string name="bookmarks_remove">حذف نشانک</string>
+
+    <string name="notes_empty_title">هنوز یادداشتی ثبت نشده است</string>
+    <string name="notes_empty_desc">یادداشت‌های شخصی شما در حین مطالعه درس‌ها به شکل آفلاین ذخیره و در به‌روزرسانی بسته‌ها حفظ می‌شوند.</string>
+    <string name="notes_edit">ویرایش</string>
+    <string name="notes_delete">حذف</string>
+    <string name="notes_delete_confirm_title">حذف یادداشت</string>
+    <string name="notes_delete_confirm_body">آیا از حذف این یادداشت شخصی مطمئن هستید؟</string>
+    <string name="notes_edit_dialog_title">ویرایش یادداشت شخصی</string>
+    <string name="notes_save_changes">ذخیره تغییرات</string>
+    <string name="notes_open_lesson">مشاهده درس</string>
+
+    <string name="reading_prefs_section_title">شخصی‌سازی مطالعه</string>
+    <string name="reading_prefs_text_size">اندازه متن</string>
+    <string name="reading_prefs_size_small">کوچک</string>
+    <string name="reading_prefs_size_medium">متوسط (پیش‌فرض)</string>
+    <string name="reading_prefs_size_large">بزرگ</string>
+    <string name="reading_prefs_size_xl">بسیار بزرگ</string>
+    <string name="reading_prefs_line_spacing">فاصله خطوط</string>
+    <string name="reading_prefs_spacing_compact">فشرده</string>
+    <string name="reading_prefs_spacing_comfortable">استاندارد</string>
+    <string name="reading_prefs_spacing_relaxed">گسترده</string>
+    <string name="reading_prefs_theme">پوسته صفحه مطالعه</string>
+    <string name="reading_prefs_theme_follow">پیروی از پوسته برنامه</string>
+    <string name="reading_prefs_theme_obsidian">تاریک عمیق</string>
+    <string name="reading_prefs_theme_graphite">گرافیت شبانه</string>
+    <string name="reading_prefs_theme_sepia">کاغذ سپیا (گرم)</string>
+    <string name="reading_prefs_theme_light">روشن تحریریه</string>
+    <string name="reading_prefs_width">عرض ستون متن</string>
+    <string name="reading_prefs_width_narrow">باریک (تمرکز بالا)</string>
+    <string name="reading_prefs_width_balanced">متعادل</string>
+    <string name="reading_prefs_width_wide">عریض</string>
+    <string name="reading_prefs_preview_title">پیش‌نمایش زنده متن مطالعه</string>
+    <string name="reading_prefs_preview_sample">پیشرفت پایدار در شناخت انسان از مشاهده دقیق و پرهیز از قضاوت شتاب‌زده آغاز می‌شود.</string>
+</resources>

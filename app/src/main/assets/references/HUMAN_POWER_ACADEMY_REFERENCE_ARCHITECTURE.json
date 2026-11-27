@@ -1,0 +1,235 @@
+{
+  "document_type": "HUMAN_POWER_ACADEMY_REFERENCE",
+  "document_id": "HPA_REFERENCE_ASCENT_ARCHITECTURE_001",
+  "title": "HUMAN POWER ACADEMY — THE ASCENT Architecture Reference",
+  "version": "1.0.0",
+  "language": [
+    "fa",
+    "en"
+  ],
+  "purpose": "Reference specification for AI Studio and future content-package design. This file describes the intended educational architecture; it is not itself an importable lesson/content package.",
+  "project": {
+    "name": "HUMAN POWER ACADEMY",
+    "learning_model": "THE ASCENT MODEL",
+    "main_character": {
+      "id": "CHAR_BEHDAD",
+      "name_fa": "بهداد",
+      "name_en": "Behdad",
+      "role": "Main fictional protagonist of the continuous educational storyline",
+      "character_rule": "Behdad begins as a learner, not an expert. He makes mistakes, faces consequences, reflects, learns, and gradually develops independent judgment."
+    }
+  },
+  "architecture_principles": [
+    {
+      "id": "PRINCIPLE_01",
+      "name": "Progressive ascent",
+      "description": "Learning moves from foundational observation toward integrated skill and independent judgment."
+    },
+    {
+      "id": "PRINCIPLE_02",
+      "name": "Interdisciplinary mixing",
+      "description": "A lesson may combine psychology, cognition, social power, nonverbal communication, influence, negotiation, leadership, interviewing, and defense. Stages are not isolated academic subjects."
+    },
+    {
+      "id": "PRINCIPLE_03",
+      "name": "Spiral learning",
+      "description": "Important concepts may reappear at higher stages with greater depth, nuance, and more demanding contexts."
+    },
+    {
+      "id": "PRINCIPLE_04",
+      "name": "Real-life transfer",
+      "description": "Learning should help users understand and practice skills in ordinary, professional, and social situations."
+    },
+    {
+      "id": "PRINCIPLE_05",
+      "name": "Offline-first delivery",
+      "description": "All imported learning content, stories, exercises, exams, explanations, notes, and progress must remain usable offline."
+    },
+    {
+      "id": "PRINCIPLE_06",
+      "name": "Pre-authored content",
+      "description": "The app displays and tracks content authored externally and imported through JSON. It must not invent missing lessons, questions, answers, or feedback."
+    }
+  ],
+  "ascent_stages": [
+    {
+      "id": "ASCENT_01_SEE",
+      "order": 1,
+      "name_en": "SEE",
+      "name_fa": "دیدن",
+      "purpose": "Build deliberate observation, self-awareness, and the ability to distinguish observation from interpretation."
+    },
+    {
+      "id": "ASCENT_02_UNDERSTAND",
+      "order": 2,
+      "name_en": "UNDERSTAND",
+      "name_fa": "فهمیدن",
+      "purpose": "Understand motives, needs, emotions, cognitive processes, status, relationships, and social structures."
+    },
+    {
+      "id": "ASCENT_03_CONNECT",
+      "order": 3,
+      "name_en": "CONNECT",
+      "name_fa": "ارتباط برقرار کردن",
+      "purpose": "Develop listening, conversation, trust-building, nonverbal awareness, and relationship skills."
+    },
+    {
+      "id": "ASCENT_04_INFLUENCE",
+      "order": 4,
+      "name_en": "INFLUENCE",
+      "name_fa": "اثر گذاشتن",
+      "purpose": "Learn ethical persuasion, negotiation, framing, initiative, and influence without coercion."
+    },
+    {
+      "id": "ASCENT_05_NAVIGATE",
+      "order": 5,
+      "name_en": "NAVIGATE",
+      "name_fa": "مدیریت موقعیت‌های دشوار",
+      "purpose": "Handle conflict, pressure, deception risks, uncertainty, and difficult interpersonal situations."
+    },
+    {
+      "id": "ASCENT_06_INTEGRATE",
+      "order": 6,
+      "name_en": "INTEGRATE",
+      "name_fa": "ترکیب مهارت‌ها",
+      "purpose": "Combine multiple skills in complex, realistic situations and evaluate consequences."
+    },
+    {
+      "id": "ASCENT_07_MASTERY",
+      "order": 7,
+      "name_en": "MASTERY",
+      "name_fa": "تسلط",
+      "purpose": "Demonstrate flexible judgment, independent analysis, responsible action, and durable skill."
+    }
+  ],
+  "learning_unit_blueprint": {
+    "note": "Flexible blueprint, not a mandatory checklist. Use only sections that genuinely serve the lesson.",
+    "possible_sequence": [
+      "story_continuation",
+      "realistic_problem_or_dilemma",
+      "event_analysis",
+      "integrated_teaching",
+      "psychological_or_behavioral_mechanism",
+      "scientific_evidence_and_limitations",
+      "practical_tools_and_conditions_of_use",
+      "daily_mission",
+      "story_decision_or_challenge",
+      "reflection_and_retrieval"
+    ],
+    "quality_rule": "Every learning unit should have a clear learning purpose and practical transfer. Avoid padding or repeating sections mechanically."
+  },
+  "story_system": {
+    "type": "continuous",
+    "main_character_id": "CHAR_BEHDAD",
+    "requirements": [
+      "Maintain a continuous timeline across stages and content packages.",
+      "Keep recurring characters, relationships, motivations, strengths, weaknesses, and prior events consistent.",
+      "Let previous decisions and events influence later situations where appropriate.",
+      "Show believable growth, setbacks, contradictions, and consequences.",
+      "Keep the protagonist a learner whose development accompanies the learner's development.",
+      "Use realistic social, personal, and professional settings."
+    ],
+    "content_policy": "The app must only display story material supplied in imported content. It must not generate story events or character details."
+  },
+  "practice_system": {
+    "daily_missions": {
+      "duration_minutes": {
+        "min": 5,
+        "max": 15
+      },
+      "purpose": "Small, practical exercises suitable for everyday life.",
+      "examples": [
+        "observe without jumping to conclusions",
+        "ask a clarifying question",
+        "reflect on a decision",
+        "identify an assumption"
+      ]
+    },
+    "chapter_challenges": {
+      "purpose": "Multi-step scenarios combining several skills.",
+      "possible_components": [
+        "context",
+        "objective",
+        "constraints",
+        "choices",
+        "consequences",
+        "reflection",
+        "prewritten_feedback"
+      ]
+    },
+    "safety_rules": [
+      "Do not encourage covert experimentation on people.",
+      "Do not teach coercion, exploitation, blackmail, or harmful deception.",
+      "Present influence skills with consent, context, boundaries, and consequences.",
+      "Do not claim body-language cues can prove lying or reveal intent with certainty."
+    ]
+  },
+  "assessment_system": {
+    "dimensions": [
+      "Knowledge",
+      "Analysis",
+      "Practice",
+      "Judgment"
+    ],
+    "exam_levels": [
+      "lesson",
+      "chapter",
+      "stage",
+      "final",
+      "integrated_scenario"
+    ],
+    "answer_visibility": "Hide correct answers and explanations until the user submits the assessment.",
+    "feedback": "Use pre-authored explanations. Do not generate answers or grade free-form real-world behavior with AI."
+  },
+  "reference_library": {
+    "official_book_count": 79,
+    "composition": {
+      "original_reference_list": 36,
+      "additional_reference_list": 43
+    },
+    "usage_rules": [
+      "Combine multiple relevant sources where appropriate; do not assign one book to each lesson.",
+      "Prefer academic research for validating empirical claims.",
+      "Distinguish established findings, hypotheses, author interpretations, and strategic frameworks.",
+      "Do not fabricate citations or claim direct access to a book that was not consulted.",
+      "Avoid reproducing or closely paraphrasing copyrighted books."
+    ],
+    "special_note": "The Discourses on Livy by Niccolò Machiavelli is not part of the confirmed 79-book reference list unless the project owner explicitly approves its addition."
+  },
+  "data_and_import_rules": {
+    "content_contract": "Use the app's existing JSON schema and field names as the source of truth.",
+    "stable_stage_ids": true,
+    "preserve_unknown_compatible_fields": true,
+    "no_silent_overwrite": true,
+    "atomic_import": true,
+    "validate_references": true,
+    "preserve_user_progress": true,
+    "preserve_existing_content": true,
+    "empty_stage_behavior": "Display the stage with a clear not-yet-published state; do not treat an empty chapter list as corruption.",
+    "important_warning": "This reference document does not replace the app's import schema and must not be treated as a content package unless the app explicitly supports this document_type."
+  },
+  "offline_requirements": {
+    "must_work_without_network": [
+      "stage and chapter navigation",
+      "reading imported lessons and stories",
+      "daily missions and chapter challenges",
+      "exams and prewritten feedback",
+      "notes, bookmarks, and learning history"
+    ],
+    "network_dependency_for_core_learning": false
+  },
+  "app_update_constraints": [
+    "Inspect the existing project before changing code.",
+    "Do not rebuild the app from scratch.",
+    "Do not change the established visual identity without explicit approval.",
+    "Do not reset or replace the database.",
+    "Use safe migrations when required.",
+    "Do not remove existing functionality.",
+    "Do not fabricate content or progress.",
+    "Report tests honestly; never claim unexecuted tests passed."
+  ],
+  "relationship_to_other_files": {
+    "HUMAN_POWER_ACADEMY_01_ASCENT_STRUCTURE.json": "Defines the actual seven-stage structure/package to be imported, subject to the app's schema validation.",
+    "this_file": "Explains the intended architecture, educational principles, story rules, practice model, assessment expectations, and implementation constraints for reference by AI Studio and future content authors."
+  }
+}

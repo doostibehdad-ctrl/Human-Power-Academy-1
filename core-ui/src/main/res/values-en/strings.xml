@@ -1,0 +1,399 @@
+<resources>
+    <string name="brand_wordmark">HUMAN POWER ACADEMY</string>
+    <string name="brand_title_localized">Human Power Academy</string>
+    <string name="phase_one_badge">PHASE 01 · FOUNDATION</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_ascent">Ascent</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_brand_emblem">Human Power Academy architectural emblem</string>
+
+    <string name="splash_subtitle">Human Capability Learning Foundation</string>
+    <string name="splash_initializing">Initializing local foundation…</string>
+
+    <string name="home_welcome_title">Welcome to Human Power Academy</string>
+    <string name="home_welcome_body">The application foundation is ready. Primary navigation, editorial dark design, and local persistence are initialized without fabricated content.</string>
+    <string name="home_section_stage">Current Learning Stage</string>
+    <string name="home_stage_empty_title">No active stage yet</string>
+    <string name="home_stage_empty_desc">The seven-stage Ascent structure is registered. Your active learning stage will appear here once educational packages are imported.</string>
+    <string name="home_stage_cta">Explore 7-Stage Ascent</string>
+
+    <string name="home_section_continue">Continue Learning</string>
+    <string name="home_continue_empty_title">Ready for curriculum packages</string>
+    <string name="home_continue_empty_desc">No lessons or chapters are loaded in the local library yet to resume.</string>
+    <string name="home_continue_cta">Open Library</string>
+
+    <string name="home_section_mission">Daily Mission</string>
+    <string name="home_mission_empty_title">No daily mission scheduled</string>
+    <string name="home_mission_empty_desc">The daily mission engine and applied drills will connect here in upcoming phases.</string>
+
+    <string name="home_section_activity">Recent Learning Activity</string>
+    <string name="home_activity_empty_title">No activity recorded</string>
+    <string name="home_activity_empty_desc">Your genuine study history will be logged here once lessons begin.</string>
+
+    <string name="home_section_progress">Progress Overview</string>
+    <string name="home_progress_empty_title">Analytics awaiting real study data</string>
+    <string name="home_progress_empty_desc">Progress metrics are strictly derived from real study activity; no simulated numbers are shown in Phase 1.</string>
+
+    <string name="ascent_header_title">Seven-Stage Ascent</string>
+    <string name="ascent_header_subtitle">Official structural roadmap of Human Power Academy. Educational content for each stage will be imported in later phases.</string>
+    <string name="ascent_stage_status_placeholder">Phase 1 Structural Placeholder</string>
+    <string name="ascent_stage_detail_title">Stage Structural Slot</string>
+    <string name="ascent_stage_detail_body">This stage is registered with its stable Ascent identifier. Lessons, stories, and exercises will be imported in upcoming phases.</string>
+    <string name="ascent_stage_dialog_close">Close</string>
+
+    <string name="library_header_title">Learning Library</string>
+    <string name="library_empty_title">No educational packages imported</string>
+    <string name="library_empty_desc">The local storage foundation is ready. Official educational packages will be imported and cataloged here in a later phase.</string>
+    <string name="library_packages_count_label">Imported local packages</string>
+
+    <string name="practice_header_title">Practice &amp; Missions</string>
+    <string name="practice_daily_title">Daily Missions</string>
+    <string name="practice_daily_desc">Reserved for structured daily application drills once the mission engine is introduced in later phases.</string>
+    <string name="practice_challenges_title">Chapter Challenges</string>
+    <string name="practice_challenges_desc">Chapter mastery challenges and applied assessments will appear here after curriculum packages are imported.</string>
+
+    <string name="progress_header_title">Learning Analytics Foundation</string>
+    <string name="progress_empty_title">No analytics data yet</string>
+    <string name="progress_empty_desc">Phase 1 does not display fabricated statistics. Local database readiness is established for future progress tracking.</string>
+    <string name="progress_foundation_title">Local Telemetry Readiness</string>
+    <string name="progress_db_ready">Initialized</string>
+    <string name="progress_db_pending">Initializing</string>
+    <string name="progress_schema_label">Schema Version</string>
+    <string name="progress_packages_label">Active Packages</string>
+
+    <string name="settings_language_section">Application Language</string>
+    <string name="settings_language_persian">فارسی (Default · RTL)</string>
+    <string name="settings_language_english">English (LTR)</string>
+    <string name="settings_theme_section">Theme Preference</string>
+    <string name="settings_theme_obsidian">Obsidian Dark (Default)</string>
+    <string name="settings_theme_graphite">Graphite Slate Dark</string>
+    <string name="settings_theme_light">Editorial Light</string>
+
+    <string name="settings_about_section">About Application</string>
+    <string name="settings_about_product_label">Product</string>
+    <string name="settings_about_phase_label">Architecture Phase</string>
+    <string name="settings_about_version_label">Version</string>
+    <string name="settings_about_appid_label">Application ID</string>
+
+    <string name="settings_local_data_section">Local Data Information</string>
+    <string name="settings_local_db_status_label">Room Database Status</string>
+    <string name="settings_local_schema_label">Schema Version</string>
+    <string name="settings_local_packages_label">Local Content Packages</string>
+    <string name="settings_local_persistence_label">Persistence Engines</string>
+    <string name="settings_local_persistence_value">Room SQLite + DataStore</string>
+
+    <!-- Phase 02: Reference Management -->
+    <string name="ref_section_title">Reference Registry</string>
+    <string name="ref_section_subtitle">Manage architecture specifications, content schema contracts, and offline validation rules</string>
+    <string name="ref_stat_total">Total</string>
+    <string name="ref_stat_active">Active</string>
+    <string name="ref_stat_inactive">Inactive</string>
+    <string name="ref_stat_attention">Attention</string>
+    <string name="ref_import_button">Import JSON Reference</string>
+    <string name="ref_empty_list">No reference documents are registered yet.</string>
+    <string name="ref_conflict_banner_title">Active Reference Conflict</string>
+
+    <string name="ref_cat_architecture">Educational Architecture Reference</string>
+    <string name="ref_cat_schema">Content Schema Reference</string>
+    <string name="ref_cat_other">Supplementary Reference</string>
+    <string name="ref_cat_package">Content Package (Phase 02 Preview)</string>
+    <string name="ref_cat_unsupported">Unsupported Document</string>
+
+    <string name="ref_status_valid">Valid</string>
+    <string name="ref_status_warnings">Valid with Warnings</string>
+    <string name="ref_status_invalid">Invalid</string>
+    <string name="ref_state_active">Active</string>
+    <string name="ref_state_inactive">Inactive</string>
+    <string name="ref_dep_issue_badge">Dependency Issue</string>
+    <string name="ref_updated_label">Updated</string>
+
+    <string name="ref_detail_title">Reference Document Details</string>
+    <string name="ref_tab_overview">Overview</string>
+    <string name="ref_tab_validation">Validation</string>
+    <string name="ref_tab_dependencies">Dependencies</string>
+    <string name="ref_tab_json">Original JSON</string>
+    <string name="ref_tab_versions">Versions</string>
+
+    <string name="ref_action_activate">Activate</string>
+    <string name="ref_action_deactivate">Deactivate</string>
+    <string name="ref_action_remove">Remove</string>
+    <string name="ref_action_restore">Restore Version</string>
+    <string name="ref_action_compare">Compare with Current</string>
+
+    <string name="ref_remove_confirm_title">Confirm Document Removal</string>
+    <string name="ref_remove_confirm_body">Are you sure you want to remove this reference document and all locally stored versions? This cannot be undone.</string>
+    <string name="ref_confirm">Confirm</string>
+    <string name="ref_cancel">Cancel</string>
+    <string name="ref_close">Close</string>
+
+    <string name="ref_meta_doc_id">Document ID</string>
+    <string name="ref_meta_doc_type">Document Type</string>
+    <string name="ref_meta_version">Version</string>
+    <string name="ref_meta_languages">Languages</string>
+    <string name="ref_meta_checksum">SHA-256 Checksum</string>
+    <string name="ref_meta_format_name">Format Name</string>
+    <string name="ref_meta_schema_version">Schema Version</string>
+    <string name="ref_meta_template_type">Template Type</string>
+    <string name="ref_meta_storage_path">Private Storage Path</string>
+
+    <string name="ref_no_findings">No validation errors or warnings recorded.</string>
+    <string name="ref_no_dependencies">No dependencies declared by this document.</string>
+    <string name="ref_dep_satisfied">Satisfied</string>
+    <string name="ref_dep_issue">Missing or Incompatible</string>
+    <string name="ref_current_version_badge">Current</string>
+    <string name="ref_json_loading">Loading original JSON…</string>
+    <string name="ref_json_unavailable">Original JSON content is unavailable.</string>
+
+    <string name="ref_preview_title">Import Preview &amp; Validation</string>
+    <string name="ref_preview_confirm_import">Register Reference</string>
+    <string name="ref_preview_confirm_update">Confirm Version Update</string>
+    <string name="ref_preview_duplicate_notice">Duplicate document: this document_id and version already exist in the registry and will not be overwritten.</string>
+    <string name="ref_preview_update_notice">A document with this document_id already exists. Confirming will register this version while keeping previous versions recoverable.</string>
+    <string name="ref_preview_package_notice">This file is a Content Package. In Phase 02 its structure is validated in preview only and is not imported as curriculum or a reference document.</string>
+
+    <string name="ref_compare_title">Version Comparison</string>
+    <string name="ref_compare_same_checksum">Both versions have identical content (matching checksum).</string>
+    <string name="ref_compare_added_keys">Added Root Keys</string>
+    <string name="ref_compare_removed_keys">Removed Root Keys</string>
+    <string name="ref_compare_modified_keys">Modified Root Keys</string>
+    <string name="ref_compare_none">None</string>
+
+    <string name="ref_err_read_file">Unable to read the selected file from device storage.</string>
+    <string name="ref_msg_imported">Reference document registered successfully.</string>
+    <string name="ref_msg_updated">New version registered; previous version preserved.</string>
+    <string name="ref_msg_restored">Selected version restored successfully.</string>
+    <string name="ref_msg_removed">Reference document removed.</string>
+
+    <!-- Phase 03: Content Package Management -->
+    <string name="pkg_section_title">Content Package Management</string>
+    <string name="pkg_section_subtitle">Offline import, schema validation, Ascent hierarchy browser, and package version lifecycle</string>
+    <string name="pkg_import_button">Import Content Package (JSON)</string>
+    <string name="pkg_history_button">Import History</string>
+    <string name="pkg_revalidate_all_button">Revalidate All</string>
+    <string name="pkg_empty_list">No content packages imported yet. Import a JSON package to populate the curriculum structure.</string>
+
+    <string name="pkg_stat_packages">Packages</string>
+    <string name="pkg_stat_chapters">Chapters</string>
+    <string name="pkg_stat_lessons">Lessons</string>
+    <string name="pkg_stat_assessments">Practice &amp; Exam</string>
+
+    <string name="pkg_hierarchy_title">Content Hierarchy (THE ASCENT MODEL)</string>
+    <string name="pkg_hierarchy_empty_stage">Awaiting content package publication for this stage</string>
+    <string name="pkg_hierarchy_chapters_count">%1$d chapters · %2$d lessons</string>
+
+    <string name="pkg_search_hint">Search by title or content ID…</string>
+    <string name="pkg_filter_stage_all">All Stages</string>
+    <string name="pkg_filter_type_all">All Package Types</string>
+    <string name="pkg_filter_lang_all">All Languages</string>
+    <string name="pkg_filter_status_all">All Statuses</string>
+    <string name="pkg_filter_status_active">Active Only</string>
+    <string name="pkg_filter_status_inactive">Inactive Only</string>
+    <string name="pkg_sort_newest">Newest Import</string>
+    <string name="pkg_sort_oldest">Oldest Import</string>
+    <string name="pkg_sort_version">Version Desc</string>
+    <string name="pkg_filter_version_hint">Filter version (e.g. 1.0.0)</string>
+    <string name="pkg_filter_date_all">All Dates</string>
+    <string name="pkg_filter_date_7d">Last 7 Days</string>
+    <string name="pkg_filter_date_30d">Last 30 Days</string>
+
+    <string name="pkg_type_part">Part Package</string>
+    <string name="pkg_type_chapter">Chapter Package</string>
+    <string name="pkg_type_lesson">Lesson Package</string>
+    <string name="pkg_type_assessment">Assessment Package</string>
+    <string name="pkg_type_mixed">Mixed Content Package</string>
+
+    <string name="pkg_count_parts">Parts</string>
+    <string name="pkg_count_chapters">Chapters</string>
+    <string name="pkg_count_lessons">Lessons</string>
+    <string name="pkg_count_scenarios">Scenarios</string>
+    <string name="pkg_count_practices">Practices</string>
+    <string name="pkg_count_exams">Exams</string>
+    <string name="pkg_count_sources">Sources</string>
+
+    <string name="pkg_preview_title">Content Package Import Preview</string>
+    <string name="pkg_preview_new_badge">New Package</string>
+    <string name="pkg_preview_update_badge">Package Update</string>
+    <string name="pkg_preview_duplicate_notice">Duplicate package: this package_id and package_version are already imported and will not be overwritten.</string>
+    <string name="pkg_preview_warning_ack">I reviewed the validation warnings and confirm importing this package</string>
+    <string name="pkg_preview_confirm_import">Confirm Atomic Import</string>
+    <string name="pkg_preview_confirm_update">Confirm Package Update</string>
+    <string name="pkg_preview_blocked_errors">Import is blocked until all validation errors are resolved.</string>
+    <string name="pkg_preview_diff_title">Version Update Diff</string>
+    <string name="pkg_preview_diff_added">Added: %1$d</string>
+    <string name="pkg_preview_diff_modified">Modified: %1$d</string>
+    <string name="pkg_preview_diff_removed">Removed: %1$d</string>
+    <string name="pkg_preview_diff_preserved">Preserved user progress: %1$d</string>
+    <string name="pkg_preview_diff_orphaned">Orphaned progress preserved safely: %1$d</string>
+
+    <string name="pkg_detail_title">Content Package Details</string>
+    <string name="pkg_tab_overview">Overview</string>
+    <string name="pkg_tab_items">Items</string>
+    <string name="pkg_tab_validation">Validation</string>
+    <string name="pkg_tab_dependencies">Dependencies</string>
+    <string name="pkg_tab_json">Original JSON</string>
+    <string name="pkg_tab_versions">Versions</string>
+
+    <string name="pkg_action_export">Export Original JSON</string>
+    <string name="pkg_action_revalidate">Revalidate</string>
+    <string name="pkg_action_remove">Remove Package</string>
+    <string name="pkg_dependent_warning_title">Active Dependent Packages</string>
+    <string name="pkg_dependent_warning_body">These active packages depend on this package: %1$s. Continue anyway? User learning progress will never be deleted.</string>
+    <string name="pkg_remove_confirm_title">Confirm Package Removal</string>
+    <string name="pkg_remove_confirm_body">Remove this content package and its locally stored versions? Your learning progress and notes remain preserved.</string>
+
+    <string name="pkg_history_title">Import History &amp; Operation Reports</string>
+    <string name="pkg_history_empty">No import, update, rollback, or removal operations recorded yet.</string>
+    <string name="pkg_history_report_title">Full Operation Report</string>
+    <string name="pkg_export_success">Original package JSON exported successfully.</string>
+    <string name="pkg_export_error">Failed to write exported JSON file.</string>
+    <string name="pkg_orphaned_notice">Preserved orphaned user progress records: %1$d</string>
+
+    <!-- Phase 04: Educational Experience -->
+    <string name="nav_stage_detail">Stage Details</string>
+    <string name="nav_chapter_browser">Chapter Browser</string>
+    <string name="nav_lesson_reader">Lesson Reader</string>
+    <string name="nav_story_viewer">Behdad Story Arc</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_personal_notes">Personal Notes</string>
+    <string name="nav_reading_preferences">Reading Preferences</string>
+
+    <string name="stage_status_not_available">Not Available</string>
+    <string name="stage_status_available">Available</string>
+    <string name="stage_status_in_progress">In Progress</string>
+    <string name="stage_status_completed">Completed</string>
+    <string name="stage_status_locked">Prerequisite Locked</string>
+
+    <string name="lesson_status_not_started">Not Started</string>
+    <string name="lesson_status_in_progress">In Progress</string>
+    <string name="lesson_status_completed">Completed</string>
+
+    <string name="home_continue_cta_lesson">Continue Lesson</string>
+    <string name="home_start_first_lesson">Start First Lesson</string>
+    <string name="home_chapters_available_section">Available Chapters</string>
+    <string name="home_recent_lessons_section">Recently Accessed Lessons</string>
+    <string name="home_tools_section">Personal Study Tools</string>
+    <string name="home_overall_progress_summary">%1$d of %2$d lessons completed</string>
+    <string name="home_stage_progress_counts">%1$d chapters · %2$d lessons (%3$d completed)</string>
+    <string name="home_open_stage_cta">Explore Stage Chapters</string>
+    <string name="home_story_timeline_cta">Behdad Story Arc</string>
+
+    <string name="ascent_stage_chapters_summary">%1$d chapters · %2$d/%3$d lessons</string>
+    <string name="ascent_stage_locked_reason">Requires completion of prerequisites: %1$s</string>
+    <string name="ascent_stage_view_details">Open Stage &amp; Chapters</string>
+
+    <string name="stage_detail_empty_chapters_title">No chapters published for this stage yet</string>
+    <string name="stage_detail_empty_chapters_desc">No active content packages define chapters for this Ascent stage yet. Import a package from the Library to populate lessons here.</string>
+    <string name="stage_detail_open_library_cta">Open Content Library</string>
+    <string name="stage_detail_chapters_section">Chapters in this Stage</string>
+    <string name="stage_detail_direct_lessons_section">Stage Lessons</string>
+    <string name="stage_detail_browse_all_chapters">Browse Chapters</string>
+
+    <string name="chapter_browser_title">Chapter Browser</string>
+    <string name="chapter_browser_empty_title">No chapters available</string>
+    <string name="chapter_browser_empty_desc">No active curriculum chapters are loaded yet. Import a validated package in Content Library.</string>
+    <string name="chapter_lessons_count">%1$d of %2$d lessons completed</string>
+    <string name="chapter_takeaways_title">Chapter Takeaways</string>
+    <string name="chapter_objectives_title">Chapter Objectives</string>
+    <string name="chapter_prev_button">Previous Chapter</string>
+    <string name="chapter_next_button">Next Chapter</string>
+
+    <string name="lesson_estimated_minutes">%1$d min read</string>
+    <string name="lesson_objectives_title">Learning Objectives</string>
+    <string name="lesson_opening_hook_title">Opening Hook</string>
+    <string name="lesson_introduction_title">Introduction</string>
+    <string name="lesson_story_title">Lesson Story</string>
+    <string name="lesson_open_story_viewer">Open in Story Viewer</string>
+    <string name="lesson_central_question_title">Central Question</string>
+    <string name="lesson_story_analysis_title">Story Analysis</string>
+    <string name="lesson_analysis_reference">Scene reference: %1$s</string>
+    <string name="lesson_analysis_observations">Direct Observations</string>
+    <string name="lesson_analysis_interpretations">Cautious Interpretations</string>
+    <string name="lesson_analysis_alternatives">Alternative Explanations</string>
+    <string name="lesson_analysis_concepts">Concept Links</string>
+    <string name="lesson_teaching_sections_title">Core Teaching</string>
+    <string name="lesson_second_examples_title">Additional Examples</string>
+    <string name="lesson_practical_techniques_title">Practical Techniques</string>
+    <string name="lesson_technique_purpose">Purpose</string>
+    <string name="lesson_technique_steps">Action Steps</string>
+    <string name="lesson_technique_contexts">Appropriate Contexts</string>
+    <string name="lesson_technique_avoid">Do Not Use When</string>
+    <string name="lesson_technique_ethics">Ethical Boundary</string>
+    <string name="lesson_limitations_title">Limitations &amp; Misconceptions</string>
+    <string name="lesson_takeaways_title">Key Takeaways</string>
+    <string name="lesson_reflection_title">Reflection Questions</string>
+    <string name="lesson_sources_title">Sources &amp; Further Reading</string>
+    <string name="lesson_unsupported_block_title">Unsupported Content Block (%1$s)</string>
+    <string name="lesson_unsupported_block_desc">This block type is not rendered in the current reader version; all supported lesson sections remain intact.</string>
+    <string name="lesson_integrity_warning_title">Content Integrity Notice</string>
+    <string name="lesson_missing_title">Lesson Unavailable</string>
+    <string name="lesson_missing_desc">This lesson ID is not present in active packages or its package was deactivated.</string>
+    <string name="lesson_mark_completed">Mark Lesson Complete</string>
+    <string name="lesson_marked_completed">Completed ✓</string>
+    <string name="lesson_prev_button">Previous Lesson</string>
+    <string name="lesson_next_button">Next Lesson</string>
+    <string name="lesson_bookmark_add">Bookmark Lesson</string>
+    <string name="lesson_bookmark_remove">Remove Bookmark</string>
+    <string name="lesson_notes_title">Personal Lesson Notes</string>
+    <string name="lesson_add_note_placeholder">Write a personal note for this lesson…</string>
+    <string name="lesson_save_note">Save Note</string>
+    <string name="lesson_open_reading_prefs">Reader Display</string>
+
+    <string name="story_main_character_badge">Protagonist · CHAR_BEHDAD</string>
+    <string name="story_setting_label">Setting</string>
+    <string name="story_characters_label">Characters</string>
+    <string name="story_continuity_recurring">Continuous Narrative Arc</string>
+    <string name="story_continuity_standalone">Standalone Story</string>
+    <string name="story_scenario_context_title">Scenario Context</string>
+    <string name="story_prev_button">Previous Story</string>
+    <string name="story_next_button">Next Story</string>
+    <string name="story_back_to_lesson">Back to Lesson</string>
+    <string name="story_broken_title">Story Integrity Error</string>
+    <string name="story_empty_title">No Active Stories Loaded</string>
+    <string name="story_empty_desc">Import educational packages with story modules to read Behdad’s chronological learning journey here.</string>
+    <string name="story_timeline_title">Story Chronology</string>
+
+    <string name="bookmarks_empty_title">No Bookmarks Yet</string>
+    <string name="bookmarks_empty_desc">Bookmark any lesson while reading to save quick access to it here.</string>
+    <string name="bookmarks_open_lesson">Open Lesson</string>
+    <string name="bookmarks_remove">Remove</string>
+
+    <string name="notes_empty_title">No Personal Notes Yet</string>
+    <string name="notes_empty_desc">Notes you record while studying lessons are stored locally and preserved safely across package updates.</string>
+    <string name="notes_edit">Edit</string>
+    <string name="notes_delete">Delete</string>
+    <string name="notes_delete_confirm_title">Delete Note</string>
+    <string name="notes_delete_confirm_body">Are you sure you want to permanently delete this personal note?</string>
+    <string name="notes_edit_dialog_title">Edit Personal Note</string>
+    <string name="notes_save_changes">Save Changes</string>
+    <string name="notes_open_lesson">Open Lesson</string>
+
+    <string name="reading_prefs_section_title">Reading Preferences</string>
+    <string name="reading_prefs_text_size">Text Size</string>
+    <string name="reading_prefs_size_small">Small</string>
+    <string name="reading_prefs_size_medium">Medium (Default)</string>
+    <string name="reading_prefs_size_large">Large</string>
+    <string name="reading_prefs_size_xl">Extra Large</string>
+    <string name="reading_prefs_line_spacing">Line Spacing</string>
+    <string name="reading_prefs_spacing_compact">Compact</string>
+    <string name="reading_prefs_spacing_comfortable">Comfortable</string>
+    <string name="reading_prefs_spacing_relaxed">Relaxed</string>
+    <string name="reading_prefs_theme">Reading Surface Theme</string>
+    <string name="reading_prefs_theme_follow">Follow App Theme</string>
+    <string name="reading_prefs_theme_obsidian">Obsidian Dark</string>
+    <string name="reading_prefs_theme_graphite">Graphite Dark</string>
+    <string name="reading_prefs_theme_sepia">Sepia Paper</string>
+    <string name="reading_prefs_theme_light">Editorial Light</string>
+    <string name="reading_prefs_width">Content Column Width</string>
+    <string name="reading_prefs_width_narrow">Narrow (Focused)</string>
+    <string name="reading_prefs_width_balanced">Balanced</string>
+    <string name="reading_prefs_width_wide">Wide</string>
+    <string name="reading_prefs_preview_title">Live Reading Preview</string>
+    <string name="reading_prefs_preview_sample">Accurate observation separates what was directly witnessed from the stories we immediately invent.</string>
+</resources>

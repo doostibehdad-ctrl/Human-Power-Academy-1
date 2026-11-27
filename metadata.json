@@ -1,0 +1,6 @@
+{
+  "name": "Human Power Academy",
+  "description": "Phase 01 modular foundation for Human Power Academy in Kotlin and Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

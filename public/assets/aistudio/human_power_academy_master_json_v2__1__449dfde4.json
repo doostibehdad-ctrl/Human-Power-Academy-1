@@ -1,0 +1,506 @@
+{
+  "format_name": "HUMAN_POWER_ACADEMY_CONTENT",
+  "schema_version": "2.0.0",
+  "template_type": "master_content_format_reference",
+  "language": "fa",
+  "direction": "rtl",
+  "course": {
+    "course_id": "human_power_academy",
+    "title_fa": "هنر نفوذ و شناخت انسان",
+    "subtitle_fa": "آکادمی داستان‌محور شناخت انسان، قدرت، ارتباطات و مهارت‌های اجتماعی",
+    "description_fa": "دوره‌ای مستقل، عمیق، داستان‌محور و مبتنی بر آموزش علمی و کاربردی. این دوره خلاصه یا بازنویسی یک کتاب واحد نیست.",
+    "parts": [
+      {
+        "part_id": "PART_01",
+        "part_number": 1,
+        "title": "شناخت ذهن انسان"
+      },
+      {
+        "part_id": "PART_02",
+        "part_number": 2,
+        "title": "قدرت، جایگاه و روان‌شناسی تاریک"
+      },
+      {
+        "part_id": "PART_03",
+        "part_number": 3,
+        "title": "زبان بدن و ارتباط غیرکلامی"
+      },
+      {
+        "part_id": "PART_04",
+        "part_number": 4,
+        "title": "نفوذ، متقاعدسازی و روابط اجتماعی"
+      },
+      {
+        "part_id": "PART_05",
+        "part_number": 5,
+        "title": "مذاکره و فروش حرفه‌ای"
+      },
+      {
+        "part_id": "PART_06",
+        "part_number": 6,
+        "title": "مصاحبه تحقیقی و کشف حقیقت"
+      },
+      {
+        "part_id": "PART_07",
+        "part_number": 7,
+        "title": "آزمایشگاه مهارت‌های انسانی"
+      }
+    ],
+    "structure_note": "تعداد فصل‌ها و درس‌ها از پیش محدود نیست؛ ساختار باید بر اساس کیفیت علمی و پیوستگی آموزشی تعیین شود."
+  },
+  "package_contract": {
+    "package_manifest": {
+      "required_fields": [
+        "package_id",
+        "package_type",
+        "package_role",
+        "schema_version",
+        "package_version",
+        "language",
+        "title",
+        "description",
+        "created_at",
+        "content_ids",
+        "depends_on",
+        "is_update",
+        "replaces_package_id"
+      ],
+      "package_type_allowed": [
+        "part_package",
+        "chapter_package",
+        "lesson_package",
+        "assessment_package",
+        "mixed_content_package"
+      ],
+      "package_role": "content",
+      "date_format": "YYYY-MM-DD",
+      "content_ids_note": "تمام شناسه‌های محتوایی موجود در همین بسته باید فهرست شوند."
+    },
+    "import_rules": [
+      "هر بسته باید پیش از ورود کامل اعتبارسنجی شود.",
+      "ورود بسته باید اتمیک باشد؛ یا تمام بسته وارد شود یا هیچ بخشی از آن.",
+      "محتوای جدید به محتوای قبلی اضافه شود و هرگز کل پایگاه محتوا را جایگزین نکند.",
+      "ورود مجدد package_id و package_version یکسان باید به‌عنوان بسته تکراری تشخیص داده شود.",
+      "شناسه‌های منتشرشده نباید تغییر کنند.",
+      "تعارض شناسه‌ها باید گزارش شود؛ جایگزینی بی‌صدای محتوا ممنوع است.",
+      "به‌روزرسانی محتوای منتشرشده فقط با is_update=true و replaces_package_id مشخص مجاز است.",
+      "ورود محتوا نباید یادداشت‌ها، نشانک‌ها، پیشرفت، نمرات یا سوابق آزمون کاربر را حذف کند.",
+      "فیلدهای ناشناخته و افزوده‌شده در نسخه‌های سازگار باید بدون خرابی داده‌های شناخته‌شده نادیده گرفته شوند.",
+      "پس از ورود، گزارش تعداد بخش‌ها، فصل‌ها، درس‌ها، سناریوها و آزمون‌های واردشده نمایش داده شود."
+    ],
+    "offline_rules": [
+      "تمام محتوای واردشده باید پس از ورود روی دستگاه ذخیره شود.",
+      "مطالعه، داستان‌ها، جملات کلیدی، تمرین‌ها و آزمون‌ها باید بدون اینترنت کار کنند.",
+      "بستن و بازکردن برنامه نباید محتوا یا سوابق کاربر را حذف کند.",
+      "هیچ قابلیت هوش مصنوعی آنلاین برای استفاده از هسته آموزشی ضروری نباشد."
+    ]
+  },
+  "content_model": {
+    "part": {
+      "required_fields": [
+        "part_id",
+        "part_number",
+        "title",
+        "description",
+        "chapter_ids"
+      ],
+      "field_types": {
+        "part_id": "string; stable unique ID",
+        "part_number": "integer",
+        "title": "string",
+        "description": "string",
+        "chapter_ids": "array of chapter_id strings"
+      }
+    },
+    "chapter": {
+      "required_fields": [
+        "chapter_id",
+        "part_id",
+        "chapter_number",
+        "title",
+        "description",
+        "learning_objectives",
+        "lesson_ids",
+        "chapter_takeaways"
+      ],
+      "field_types": {
+        "chapter_id": "string; stable unique ID",
+        "part_id": "string; must reference an existing part",
+        "chapter_number": "integer",
+        "title": "string",
+        "description": "string",
+        "learning_objectives": "array of strings",
+        "lesson_ids": "array of lesson_id strings",
+        "chapter_takeaways": "array of key_takeaway objects"
+      }
+    },
+    "lesson": {
+      "required_fields": [
+        "lesson_id",
+        "chapter_id",
+        "lesson_number",
+        "title",
+        "subtitle",
+        "estimated_minutes",
+        "learning_objectives",
+        "opening_hook",
+        "story",
+        "central_question",
+        "story_analysis",
+        "teaching_sections",
+        "second_examples",
+        "practical_techniques",
+        "limitations_and_misconceptions",
+        "key_takeaways",
+        "practice_ids",
+        "scenario_ids",
+        "exam_ids"
+      ],
+      "field_types": {
+        "lesson_id": "string; stable unique ID",
+        "chapter_id": "string; must reference an existing chapter",
+        "lesson_number": "integer",
+        "title": "string",
+        "subtitle": "string",
+        "estimated_minutes": "integer",
+        "learning_objectives": "array of measurable learning objectives",
+        "opening_hook": "string; compelling opening paragraph or question",
+        "story": "story object; fictional, coherent and engaging",
+        "central_question": "string; question that creates curiosity",
+        "story_analysis": "array of analysis blocks connecting story events to concepts",
+        "teaching_sections": "array of structured educational sections",
+        "second_examples": "array of grounded examples across different contexts",
+        "practical_techniques": "array of practical technique objects",
+        "limitations_and_misconceptions": "array of caveats and common errors",
+        "key_takeaways": "array of key_takeaway objects",
+        "practice_ids": "array of practice_id strings",
+        "scenario_ids": "array of scenario_id strings",
+        "exam_ids": "array of exam_id strings"
+      }
+    },
+    "story": {
+      "required_fields": [
+        "story_id",
+        "title",
+        "setting",
+        "characters",
+        "narrative",
+        "continuity"
+      ],
+      "field_types": {
+        "story_id": "string; stable unique ID",
+        "title": "string",
+        "setting": "string",
+        "characters": "array of fictional character objects",
+        "narrative": "string; complete narrative in readable paragraphs",
+        "continuity": "object describing recurring story arc or standalone status"
+      },
+      "character_object": {
+        "character_id": "string",
+        "name": "string",
+        "role": "string",
+        "brief_profile": "string; fictional narrative details only"
+      },
+      "continuity_object": {
+        "type": "standalone | recurring_arc",
+        "arc_id": "string or null",
+        "sequence_number": "integer or null",
+        "previous_story_id": "string or null",
+        "next_story_id": "string or null"
+      }
+    },
+    "story_analysis_block": {
+      "required_fields": [
+        "block_id",
+        "story_reference",
+        "observations",
+        "interpretations",
+        "alternative_explanations",
+        "concept_links"
+      ],
+      "field_types": {
+        "block_id": "string",
+        "story_reference": "string; scene, event or dialogue reference",
+        "observations": "array of directly observable facts from the story",
+        "interpretations": "array of cautious interpretations",
+        "alternative_explanations": "array of plausible alternatives",
+        "concept_links": "array of course concept IDs or labels"
+      }
+    },
+    "teaching_section": {
+      "required_fields": [
+        "section_id",
+        "heading",
+        "body",
+        "concepts"
+      ],
+      "field_types": {
+        "section_id": "string",
+        "heading": "string",
+        "body": "string; substantive original educational explanation",
+        "concepts": "array of concept labels or IDs"
+      }
+    },
+    "practical_technique": {
+      "required_fields": [
+        "technique_id",
+        "name",
+        "purpose",
+        "steps",
+        "appropriate_contexts",
+        "do_not_use_when",
+        "ethical_boundary"
+      ],
+      "field_types": {
+        "technique_id": "string",
+        "name": "string",
+        "purpose": "string",
+        "steps": "array of actionable steps",
+        "appropriate_contexts": "array of strings",
+        "do_not_use_when": "array of strings",
+        "ethical_boundary": "string"
+      }
+    },
+    "key_takeaway": {
+      "required_fields": [
+        "takeaway_id",
+        "text",
+        "explanation",
+        "kind"
+      ],
+      "field_types": {
+        "takeaway_id": "string; stable unique ID",
+        "text": "string; concise, memorable sentence",
+        "explanation": "string; short explanation",
+        "kind": "principle | scientific_finding | author_summary | caution"
+      }
+    },
+    "scenario": {
+      "required_fields": [
+        "scenario_id",
+        "lesson_id",
+        "title",
+        "context",
+        "prompt",
+        "choices",
+        "feedback_by_choice",
+        "best_choice_id",
+        "learning_objective"
+      ],
+      "field_types": {
+        "scenario_id": "string; stable unique ID",
+        "lesson_id": "string",
+        "title": "string",
+        "context": "string; fictional scenario",
+        "prompt": "string",
+        "choices": "array of choice objects with choice_id and text",
+        "feedback_by_choice": "object keyed by choice_id; feedback and consequences",
+        "best_choice_id": "string; may be null when multiple defensible choices exist",
+        "learning_objective": "string"
+      },
+      "choice_object": {
+        "choice_id": "string",
+        "text": "string"
+      }
+    },
+    "practice": {
+      "required_fields": [
+        "practice_id",
+        "lesson_id",
+        "title",
+        "instructions",
+        "completion_criteria",
+        "reflection_questions"
+      ],
+      "field_types": {
+        "practice_id": "string; stable unique ID",
+        "lesson_id": "string",
+        "title": "string",
+        "instructions": "array of steps or instructions",
+        "completion_criteria": "array of observable completion criteria",
+        "reflection_questions": "array of questions"
+      }
+    },
+    "exam": {
+      "required_fields": [
+        "exam_id",
+        "exam_type",
+        "title",
+        "related_ids",
+        "question_count",
+        "questions",
+        "answer_key"
+      ],
+      "exam_types": [
+        "lesson_exam",
+        "chapter_exam",
+        "part_exam",
+        "final_exam"
+      ],
+      "field_types": {
+        "exam_id": "string; stable unique ID",
+        "exam_type": "lesson_exam | chapter_exam | part_exam | final_exam",
+        "title": "string",
+        "related_ids": "array of lesson_id, chapter_id and/or part_id strings",
+        "question_count": "integer; must equal questions.length",
+        "questions": "array of question objects",
+        "answer_key": "object keyed by question_id"
+      },
+      "question_object": {
+        "required_fields": [
+          "question_id",
+          "question_type",
+          "difficulty",
+          "prompt",
+          "options",
+          "learning_objective"
+        ],
+        "question_type_allowed": [
+          "concept",
+          "scenario_analysis",
+          "decision_making",
+          "error_detection",
+          "sequence_ordering",
+          "comparison"
+        ],
+        "difficulty_allowed": [
+          "basic",
+          "intermediate",
+          "advanced"
+        ],
+        "options": "array of exactly four objects, each with option_id (A-D) and text",
+        "learning_objective": "string"
+      },
+      "answer_key_entry": {
+        "required_fields": [
+          "correct_option_id",
+          "correct_reason",
+          "option_analysis",
+          "learning_point"
+        ],
+        "correct_option_id": "A | B | C | D",
+        "correct_reason": "string",
+        "option_analysis": {
+          "A": "string",
+          "B": "string",
+          "C": "string",
+          "D": "string"
+        },
+        "learning_point": "string"
+      }
+    }
+  },
+  "quality_standards": {
+    "storytelling": [
+      "هر درس باید با قلاب روایی، پرسش یا موقعیت کنجکاوی‌برانگیز شروع شود.",
+      "داستان باید شخصیت، هدف، تعارض و پیامد روشن داشته باشد و صرفاً مقدمه تزئینی نباشد.",
+      "داستان‌ها باید باورپذیر، خوش‌خوان، دارای دیالوگ طبیعی و متناسب با موضوع باشند.",
+      "از شخصیت‌های داستانی تکرارشونده و خط داستانی چندفصلی در صورت کمک به یادگیری استفاده شود.",
+      "داستان‌های مستقل نیز برای تنوع مجازند.",
+      "پس از داستان، تحلیل باید صریحاً مشخص کند چه چیزی مشاهده شده و چه چیزی صرفاً تفسیر احتمالی است."
+    ],
+    "educational_depth": [
+      "هر درس باید مفهوم، سازوکار، شواهد، کاربرد، محدودیت و سوءبرداشت‌های رایج را توضیح دهد.",
+      "محتوا باید عمیق و خودبسنده باشد؛ از خلاصه‌گویی سطحی پرهیز شود.",
+      "هر ادعای علمی مهم باید با منبع معتبر قابل پیگیری پشتیبانی شود؛ در صورت امکان نام نویسنده، اثر، سال و شناسه منبع ثبت شود.",
+      "نظریه، یافته پژوهشی، مثال فرضی و برداشت نویسنده باید از یکدیگر متمایز باشند.",
+      "از جعل پژوهش، نقل‌قول، آمار یا منبع ممنوع است."
+    ],
+    "human_behavior_and_ethics": [
+      "از یک حرکت زبان بدن یا نشانه منفرد نمی‌توان دروغ، نیت یا شخصیت فرد را قطعی تشخیص داد.",
+      "تحلیل رفتار باید زمینه، خط پایه فرد، چند نشانه و توضیح‌های جایگزین را در نظر بگیرد.",
+      "روان‌شناسی تاریک با هدف شناخت، تشخیص، پیشگیری و دفاع آموزش داده شود؛ نه فریب، اجبار یا آسیب روانی.",
+      "سناریوها و پرونده‌ها فرضی باشند و به تحلیل هوش مصنوعی یا ارزیابی افراد واقعی وابسته نباشند.",
+      "مصاحبه تحقیقی بر سؤال‌پرسیدن غیرالقایی، دقت روایت، حافظه و پرهیز از اعتراف‌گیری اجباری متمرکز باشد."
+    ],
+    "assessment": [
+      "سؤال‌ها باید فهم و کاربرد را بسنجند، نه فقط حفظ متن.",
+      "گزینه‌های انحرافی باید باورپذیر و متمایز باشند.",
+      "توزیع پاسخ صحیح میان A تا D متوازن و غیرقابل حدس باشد.",
+      "آزمون فصل، بخش و نهایی باید سؤال‌های تازه و غیرتکراری داشته باشند.",
+      "برای هر چهار گزینه تحلیل آموزشی جداگانه ارائه شود.",
+      "پاسخ‌نامه در زمان آزمون نمایش داده نشود و پس از ثبت نهایی پاسخ‌ها آشکار شود."
+    ],
+    "key_takeaways": [
+      "هر درس باید چند جمله کلیدی کوتاه و به‌یادماندنی داشته باشد.",
+      "جملات باید خلاصه واقعی مفهوم باشند، نه شعار توخالی.",
+      "جملات علمی، جمع‌بندی نویسنده و هشدارها با kind مشخص شوند.",
+      "امکان ذخیره و نمایش مجموعه جملات منتخب در اپلیکیشن وجود داشته باشد."
+    ],
+    "originality": [
+      "تمام متن‌ها، داستان‌ها، تمرین‌ها و سؤال‌ها باید با بیان مستقل تولید شوند.",
+      "از بازنشر طولانی متن کتاب‌ها یا ترجمه‌های دارای حق نشر خودداری شود.",
+      "منابع الهام‌بخش برای مطالعه و ارجاع هستند، نه مجوز کپی‌برداری."
+    ]
+  },
+  "app_behavior_contract": {
+    "lesson_flow": [
+      "opening_hook",
+      "story",
+      "central_question",
+      "story_analysis",
+      "teaching_sections",
+      "second_examples",
+      "practical_techniques",
+      "limitations_and_misconceptions",
+      "key_takeaways",
+      "practice",
+      "scenario",
+      "lesson_exam"
+    ],
+    "required_features": [
+      "کتابخانه بخش‌ها، فصل‌ها و درس‌ها",
+      "نمایش داستان با خوانایی بالا و پاراگراف‌بندی مناسب",
+      "نمایش مرحله‌ای تحلیل داستان و آموزش",
+      "بخش اختصاصی جملات کلیدی در هر درس و فصل",
+      "ذخیره جملات منتخب در کتابخانه شخصی",
+      "سناریوهای فرضی تعاملی با بازخورد از پیش نوشته‌شده",
+      "تمرین و دفترچه یادداشت محلی",
+      "آزمون درس، فصل، بخش و نهایی",
+      "مرور زمان‌بندی‌شده بر اساس عملکرد کاربر، بدون هوش مصنوعی",
+      "داشبورد پیشرفت و سوابق یادگیری",
+      "ورود بسته‌های JSON و اعتبارسنجی پیش از ورود",
+      "عملکرد کامل هسته آموزشی به‌صورت آفلاین"
+    ],
+    "answer_visibility": {
+      "during_exam": "پاسخ صحیح و تحلیل گزینه‌ها مخفی بمانند.",
+      "after_submission": "پاسخ صحیح، توضیح چهار گزینه و نکته آموزشی نمایش داده شوند."
+    },
+    "user_data": [
+      "یادداشت‌ها، نشانک‌ها، جملات منتخب، پیشرفت و نمرات باید مستقل از بسته‌های محتوایی ذخیره شوند.",
+      "افزودن یا به‌روزرسانی محتوا نباید داده‌های شخصی یادگیری را پاک کند."
+    ]
+  },
+  "authoring_template": {
+    "package_manifest": {
+      "package_id": "hpa_part01_chapter01_v1",
+      "package_type": "chapter_package",
+      "package_role": "content",
+      "schema_version": "2.0.0",
+      "package_version": "1.0.0",
+      "language": "fa",
+      "title": "عنوان بسته",
+      "description": "شرح دقیق محتوای بسته",
+      "created_at": "YYYY-MM-DD",
+      "content_ids": [],
+      "depends_on": [],
+      "is_update": false,
+      "replaces_package_id": null
+    },
+    "parts": [],
+    "chapters": [],
+    "lessons": [],
+    "scenarios": [],
+    "practices": [],
+    "exams": [],
+    "sources": []
+  },
+  "compatibility_policy": {
+    "breaking_change_requires_major_schema_version": true,
+    "stable_ids": true,
+    "unknown_fields_should_be_ignored_when_compatible": true,
+    "old_content_and_user_progress_must_be_preserved": true,
+    "template_file_is_importable_course_content": false,
+    "template_notice_fa": "این فایل مرجع ساختار و قرارداد تولید محتواست، نه بسته درس واقعی. بسته‌های محتوایی آینده باید با همین ساختار و schema_version ساخته شوند."
+  }
+}
